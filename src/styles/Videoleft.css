@@ -1,0 +1,160 @@
+.videoleft{
+
+
+    width: 1000px ;
+    /* max-height: fit-content; */
+padding:5px 10px;
+}
+iframe{
+width: 102%;
+height: 60vh;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5vh;
+}
+.infoleft{
+    color: gray;
+    display: flex;
+    justify-content: flex-start;
+    gap: 3px;
+    font-size: .9rem;
+    align-items: center;
+}
+.title{
+    font-size: 1rem;
+    font-weight: bolder;
+}
+.inforight{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+.inforight img{
+    width: 1.5vw;
+}
+.inforight .like,.share,.dislike,.save{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.dislike{
+    position: relative;
+    top: 2px;
+}
+.desc{
+    margin-top: 2vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.desc img{
+    width: 3vw;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+.desc .descleft{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+gap: 10px;
+}
+.ns{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+.ns .name{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.ns .subsc{
+    color: gray;
+    font-size: .8rem;
+}
+.descright button{
+    border: none;
+    outline: none;
+    background-color: red;
+    border-radius: 20px;
+    padding:7px 10px;
+    color: white;
+
+}
+.description{
+    margin-top: 1vw;
+
+}
+.commentsec{
+    margin-top: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+.commentsec .commentcount{
+    color: gray;
+    font-weight: bold;
+}
+.commentsec .user{
+
+    width: 2vw;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+.comment{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 4vh;
+}
+.comment .top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.comment .down{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-left: 2.5vw;
+    gap: 1vh;
+}
+.ld{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding-left: 1vw;
+}
+ .comment .aa,.dislikex{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    gap: 5px;
+    text-align: center;
+
+}
+.aa,.dislikex img{
+    width: 1.5vw;
+}
+.aa img{
+    width: 1.5vw;
+}
+video{
+    border-radius:7px ;
+}

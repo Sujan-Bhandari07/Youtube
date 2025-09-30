@@ -1,0 +1,8 @@
+.home{
+display: flex;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 70px;
+    padding: 20px 10px;
+
+}

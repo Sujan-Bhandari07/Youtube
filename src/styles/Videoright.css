@@ -1,0 +1,46 @@
+img{
+    width: 13vw;
+    border-radius: 7px;
+}
+.videoright{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.3vh;
+    padding-top: 1.5vh;
+    width: 35%;
+
+}
+.recomcard{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+
+    gap: .7vw;
+    width: 100%;
+
+}
+.recomside{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1vh;
+}
+.recomside .title{
+    font-size: 1rem;
+    text-align: left;
+
+
+}
+
+.nv{
+    color: gray;
+    font-size: .9rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+}

@@ -1,0 +1,69 @@
+
+.nn{
+
+
+background-color: white;
+
+    right: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+padding: 10px 20px;
+
+
+
+}
+.navleft{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.navleft :nth-child(1){
+    width: 30px;
+}
+.navleft :nth-last-child(1){
+    width: 150px;
+}
+.navmiddle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 20px;
+padding: 5px 10px;
+width: 25%;
+
+}
+.navmiddle input{
+    border: none;
+    outline: none;
+    font-size: 1rem;
+
+}
+.navmiddle input::placeholder{
+    color: gray;
+}
+
+.navmiddle img{
+    width: 20px;
+}
+.navright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.navright img{
+    width: 30px;
+}
+.navright :nth-last-child(1){
+    border-radius: 50%;
+}
+hr{
+    margin-top: 10px;
+}

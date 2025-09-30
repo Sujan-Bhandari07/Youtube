@@ -1,0 +1,43 @@
+.feed{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+
+
+
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 7px;
+    flex-direction: column;
+    width: 284px;
+    padding: 5px;
+
+
+}
+.cards img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+.title{
+
+    text-align: left;
+
+font-size: 10px;
+}
+.vt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+.vt .views,.time{
+    color: gray;
+}
